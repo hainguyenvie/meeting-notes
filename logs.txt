@@ -1,0 +1,244 @@
+(stt) PS D:\viettel\meeting-minutes\meeting-minutes\frontend> pnpm run tauri:dev
+
+> meetily@0.1.1 tauri:dev D:\viettel\meeting-minutes\meeting-minutes\frontend
+> node scripts/tauri-auto.js dev
+
+⚠️  WHISPER_NO_GPU=1 detected - forcing CPU-only mode
+
+
+🚀 Running: tauri dev (CPU-only mode)
+
+     Running BeforeDevCommand (`pnpm dev`)
+
+> meetily@0.1.1 dev D:\viettel\meeting-minutes\meeting-minutes\frontend
+> next dev -p 3118
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3118
+
+ ✓ Starting...
+     Running DevCommand (`cargo  run --no-default-features --features platform-default --color always --`)
+        Info Watching D:\viettel\meeting-minutes\meeting-minutes\frontend\src-tauri for changes...
+   Compiling meetily v0.1.1 (D:\viettel\meeting-minutes\meeting-minutes\frontend\src-tauri)
+warning: meetily@0.1.1: 🚀 Building Meetily for: windows
+warning: meetily@0.1.1: ⚠️  Windows: Using CPU-only mode (no GPU or BLAS acceleration)
+warning: meetily@0.1.1: 💡 For NVIDIA GPU: cargo build --release --features cuda
+warning: meetily@0.1.1: 💡 For AMD/Intel GPU: cargo build --release --features vulkan
+warning: meetily@0.1.1: 💡 For CPU optimization: cargo build --release --features openblas
+warning: meetily@0.1.1: 🎯 NVIDIA GPU detected! Consider rebuilding with --features cuda
+warning: meetily@0.1.1: 📊 Performance: CPU-only builds are significantly slower than GPU/BLAS builds
+warning: meetily@0.1.1: 📚 See README.md for GPU/BLAS setup instructions
+ ✓ Ready in 5.4s=====================> ] 727/729: meetily
+warning: unused import: `warn`
+  --> src\audio\devices\fallback.rs:22:17
+   |
+22 | use log::{info, warn};
+   |                 ^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `find_builtin_input_device`
+  --> src\audio\devices\fallback.rs:25:47
+   |
+25 | use super::microphone::{default_input_device, find_builtin_input_device};
+   |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `crate::audio::device_detection::InputDeviceKind`
+  --> src\audio\devices\fallback.rs:27:5
+   |
+27 | use crate::audio::device_detection::InputDeviceKind;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `perf_debug`
+ --> src\audio\pipeline.rs:7:13
+  |
+7 | use crate::{perf_debug, batch_audio_metric};
+  |             ^^^^^^^^^^
+
+warning: unused import: `ChildStderr`
+  --> src\audio\transcription\zipformer_provider.rs:11:29
+   |
+11 | use tokio::process::{Child, ChildStderr, ChildStdin, ChildStdout, Command};
+   |                             ^^^^^^^^^^^
+
+warning: unused import: `tauri::Manager`
+  --> src\notifications\commands.rs:10:5
+   |
+10 | use tauri::Manager;
+   |     ^^^^^^^^^^^^^^
+
+warning: unused imports: `perf_debug` and `perf_trace`
+  --> src\whisper_engine\whisper_engine.rs:13:13
+   |
+13 | use crate::{perf_debug, perf_trace};
+   |             ^^^^^^^^^^  ^^^^^^^^^^
+
+warning: unused import: `ModelType`
+ --> src\zipformer_engine\commands.rs:5:59
+  |
+5 | use super::{get_zipformer_model_dir, is_model_downloaded, ModelType};
+  |                                                           ^^^^^^^^^
+
+warning: unused import: `std::io::BufRead`
+  --> src\audio\transcription\phowhisper_provider.rs:10:5
+   |
+10 | use std::io::BufRead;
+   |     ^^^^^^^^^^^^^^^^
+
+warning: unused variable: `app`
+   --> src\api\api.rs:893:5
+    |
+893 |     app: AppHandle<R>,
+    |     ^^^ help: if this is intentional, prefix it with an underscore: `_app`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `recording_sender` is never read
+   --> src\audio\pipeline.rs:201:5
+    |
+194 | pub struct AudioCapture {
+    |            ------------ field in this struct
+...
+201 |     recording_sender: Option<mpsc::UnboundedSender<AudioChunk>>,
+    |     ^^^^^^^^^^^^^^^^
+    |
+    = note: `AudioCapture` has a derived impl for the trait `Clone`, but this is intentionally ignored during dead code analysis
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `state` is never read
+   --> src\audio\pipeline.rs:683:5
+    |
+680 | pub struct AudioPipeline {
+    |            ------------- field in this struct
+...
+683 |     state: Arc<RecordingState>,
+    |     ^^^^^
+
+warning: field `process` is never read
+  --> src\audio\transcription\phowhisper_provider.rs:22:5
+   |
+20 | pub struct PhoWhisperProvider {
+   |            ------------------ field in this struct
+21 |     /// Python subprocess handle
+22 |     process: Arc<Mutex<Child>>,
+   |     ^^^^^^^
+
+warning: function `get_builtin_templates` is never used
+  --> src\summary\templates\defaults.rs:15:8
+   |
+15 | pub fn get_builtin_templates() -> Vec<(&'static str, &'static str)> {
+   |        ^^^^^^^^^^^^^^^^^^^^^
+
+warning: `meetily` (lib) generated 14 warnings (run `cargo fix --lib -p meetily` to apply 9 suggestions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2m 11s
+     Running `target\debug\meetily.exe`
+[2025-12-18T17:28:05Z INFO  meetily] Starting application...
+[2025-12-18T17:28:05Z INFO  app_lib::whisper_engine::system_monitor] Initializing system monitor
+[2025-12-18T17:28:09Z INFO  app_lib] Application setup complete
+[2025-12-18T17:28:09Z INFO  app_lib] Initializing notification system...
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::commands] Initializing notification manager...
+[2025-12-18T17:28:09Z INFO  app_lib::whisper_engine::commands] Models directory set to: C:\Users\OS\AppData\Roaming\com.meetily.ai\models
+[2025-12-18T17:28:09Z INFO  app_lib::parakeet_engine::commands] Parakeet models directory set to: C:\Users\OS\AppData\Roaming\com.meetily.ai\models
+[2025-12-18T17:28:09Z INFO  app_lib::whisper_engine::whisper_engine] WhisperEngine using models directory: C:\Users\OS\AppData\Roaming\com.meetily.ai\models
+[2025-12-18T17:28:09Z INFO  app_lib::whisper_engine::whisper_engine] Debug mode: true
+[2025-12-18T17:28:09Z INFO  app_lib::parakeet_engine::parakeet_engine] ParakeetEngine using models directory: C:\Users\OS\AppData\Roaming\com.meetily.ai\models\parakeet
+[2025-12-18T17:28:09Z INFO  app_lib::whisper_engine::whisper_engine] No GPU acceleration features detected - using CPU processing
+[2025-12-18T17:28:09Z INFO  app_lib::whisper_engine::whisper_engine] Hardware acceleration support: disabled
+[2025-12-18T17:28:09Z INFO  app_lib::database::manager] Tauri DB path: C:\Users\OS\AppData\Roaming\com.meetily.ai\meeting_minutes.sqlite
+[2025-12-18T17:28:09Z INFO  app_lib::database::manager] Legacy backend DB path: C:\Users\OS\AppData\Roaming\com.meetily.ai\meeting_minutes.db
+[2025-12-18T17:28:09Z INFO  app_lib::database::setup] Database initialized successfully
+[2025-12-18T17:28:09Z INFO  app_lib] Initializing bundled templates directory...
+[2025-12-18T17:28:09Z INFO  app_lib] Setting bundled templates directory to: "\\\\?\\D:\\viettel\\meeting-minutes\\meeting-minutes\\frontend\\src-tauri\\target\\debug\\templates"
+[2025-12-18T17:28:09Z INFO  app_lib::summary::templates::loader] Bundled templates directory set to: "\\\\?\\D:\\viettel\\meeting-minutes\\meeting-minutes\\frontend\\src-tauri\\target\\debug\\templates"
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Loaded notification settings from disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Saved notification settings to disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::manager] NotificationManager created successfully
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::manager] Initializing notification system...
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Loaded notification settings from disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Loaded notification settings from disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::manager] Notification system initialized successfully
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::commands] Notification manager initialized successfully
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Loaded notification settings from disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Saved notification settings to disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Updated notification consent: true
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::manager] User consent set to: true
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::system] Requesting notification permission
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::system] Notification permission granted (automatic for Tauri apps)
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Loaded notification settings from disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Saved notification settings to disk
+[2025-12-18T17:28:09Z INFO  app_lib::notifications::settings] Updated system notification permission: true
+[2025-12-18T17:28:09Z INFO  app_lib] Notification system initialized with default permissions
+[2025-12-18T17:28:09Z INFO  app_lib::tray] Tray: update_tray_menu_async called
+[2025-12-18T17:28:09Z INFO  app_lib::tray] Tray: get_current_recording_state - is_recording: false
+[2025-12-18T17:28:09Z INFO  app_lib::tray] Tray: Recording state is Stopped
+[2025-12-18T17:28:09Z INFO  app_lib::tray] Tray: Current recording state: Stopped
+[2025-12-18T17:28:09Z INFO  app_lib::tray] Tray: Menu update result: Ok(())
+ ○ Compiling / ...
+ ✓ Compiled / in 10.5s (1703 modules)
+TranscriptView render: {
+  isRecording: false,
+  isPaused: false,
+  isProcessing: false,
+  isStopping: false,
+  transcriptCount: 0,
+  shouldShowListening: false
+}
+ GET / 200 in 11811ms
+ ✓ Compiled in 1499ms (851 modules)
+TranscriptView render: {
+  isRecording: false,
+  isPaused: false,
+  isProcessing: false,
+  isStopping: false,
+  transcriptCount: 0,
+  shouldShowListening: false
+}
+ GET / 200 in 82ms
+[2025-12-18T17:28:25Z INFO  app_lib::audio::devices::platform::windows] Using WASAPI host for Windows audio device enumeration
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] api_get_transcript_config called (native)
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] Found transcript config: provider=phowhisper, model=phowhisper-medium
+[2025-12-18T17:28:25Z ERROR app_lib::api::api] Failed to get transcript API key for provider phowhisper: encountered unexpected or invalid data: Invalid provider: phowhisper
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] api_get_model_config called (native)
+[2025-12-18T17:28:25Z INFO  app_lib] Retrieved language preference: auto-translate
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] ✅ Found model config in database: provider=openai, model=gpt-4o, whisperModel=large-v3, ollamaEndpoint=None
+[2025-12-18T17:28:25Z INFO  app_lib::audio::recording_preferences] Loaded recording preferences: save_folder="C:\\Users\\OS\\Music\\meetily-recordings", auto_save=true, format=mp4
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] Successfully retrieved model config and API key.
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] api_get_model_config called (native)
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] api_get_transcript_config called (native)
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] ✅ Found model config in database: provider=openai, model=gpt-4o, whisperModel=large-v3, ollamaEndpoint=None
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] api_get_meetings called with auth_token(native) : false
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] Found transcript config: provider=phowhisper, model=phowhisper-medium
+[2025-12-18T17:28:25Z ERROR app_lib::api::api] Failed to get transcript API key for provider phowhisper: encountered unexpected or invalid data: Invalid provider: phowhisper
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] Successfully retrieved model config and API key.
+[2025-12-18T17:28:25Z INFO  app_lib::api::api] Successfully got 34 meetings
+[2025-12-18T17:28:25Z INFO  app_lib::audio::devices::platform::windows] Found 2 Windows audio devices
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 952ms (884 modules)
+ GET /favicon.ico 200 in 1204ms
+[2025-12-18T17:28:32Z INFO  app_lib::api::api] api_get_transcript_api_key called (native) for provider 'zipformer'
+[2025-12-18T17:28:32Z INFO  app_lib::api::api] Successfully retrieved transcript API key for provider 'zipformer'.
+[2025-12-18T17:28:38Z INFO  app_lib] 🚀 CALLED start_recording_with_devices_and_meeting - Mic: None, System: None, Meeting: None
+[2025-12-18T17:28:38Z INFO  app_lib] No devices specified, starting with defaults and meeting: None
+[2025-12-18T17:28:38Z INFO  app_lib::audio::recording_commands] Starting recording with default devices, meeting: None
+[2025-12-18T17:28:38Z INFO  app_lib::audio::recording_commands] 🔍 IS_RECORDING state check: false
+[2025-12-18T17:28:38Z INFO  app_lib::audio::recording_commands] 🔍 Validating transcription model availability before starting recording...
+[2025-12-18T17:28:38Z INFO  app_lib::api::api] api_get_transcript_config called (native)
+[2025-12-18T17:28:38Z INFO  app_lib::api::api] Found transcript config: provider=phowhisper, model=phowhisper-medium
+[2025-12-18T17:28:38Z ERROR app_lib::api::api] Failed to get transcript API key for provider phowhisper: encountered unexpected or invalid data: Invalid provider: phowhisper
+[2025-12-18T17:28:38Z WARN  app_lib::audio::transcription::engine] ⚠️ Failed to get transcript config: encountered unexpected or invalid data: Invalid provider: phowhisper, defaulting to localWhisper
+[2025-12-18T17:28:38Z INFO  app_lib::audio::transcription::engine] 🔍 Validating Whisper model...
+[2025-12-18T17:28:38Z INFO  app_lib::api::api] api_get_transcript_config called (native)
+[2025-12-18T17:28:38Z INFO  app_lib::api::api] Found transcript config: provider=phowhisper, model=phowhisper-medium
+[2025-12-18T17:28:38Z ERROR app_lib::api::api] Failed to get transcript API key for provider phowhisper: encountered unexpected or invalid data: Invalid provider: phowhisper
+[2025-12-18T17:28:38Z WARN  app_lib::whisper_engine::commands] Failed to get transcript config from API: encountered unexpected or invalid data: Invalid provider: phowhisper, will auto-select model
+[2025-12-18T17:28:38Z INFO  app_lib::whisper_engine::commands] No configured model, loading first available: base
+[2025-12-18T17:28:38Z INFO  app_lib::whisper_engine::whisper_engine] Loading model: base
+[2025-12-18T17:28:38Z INFO  app_lib::audio::hardware_detector] Detected hardware profile: HardwareProfile { cpu_cores: 12, has_gpu_acceleration: true, gpu_type: Cuda, memory_gb: 8, performance_tier: High }
+whisper_init_from_file_with_params_no_state: loading model from 'C:\Users\OS\AppData\Roaming\com.meetily.ai\models\ggml-base.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 2.2s (1738 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 2781ms

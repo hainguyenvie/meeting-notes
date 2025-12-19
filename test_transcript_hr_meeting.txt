@@ -1,0 +1,120 @@
+[00:00] Xin chào các anh chị
+[00:03] Chúng ta bắt đầu cuộc họp hôm nay về vấn đề nhân sự
+[00:07] Hôm nay có mặt đầy đủ Ban Giám đốc và các trưởng phòng ban
+[00:12] Tôi xin phép được chủ trì cuộc họp
+[00:16] Cảm ơn bà Hương
+[00:19] Hôm nay chúng ta có ba vấn đề chính cần bàn
+[00:23] Thứ nhất là chính sách lương thưởng tết
+[00:27] Thứ hai là kế hoạch tuyển dụng quý một
+[00:31] Và thứ ba là chương trình đào tạo nâng cao năng lực cho cán bộ
+[00:37] Vâng chúng ta bắt đầu với vấn đề thứ nhất về chính sách thưởng tết
+[00:43] Theo đề xuất ban đầu của phòng Nhân sự
+[00:47] Chúng tôi đề nghị mức thưởng tết là hai tháng lương cơ bản
+[00:52] Cho toàn thể nhân viên
+[00:56] Tôi xin phép được phát biểu
+[01:00] Theo báo cáo tài chính quý bốn
+[01:04] Doanh thu của công ty chỉ đạt tám mươi lăm phần trăm kế hoạch
+[01:10] Nếu thưởng hai tháng lương sẽ ảnh hưởng nghiêm trọng đến ngân sách năm sau
+[01:17] Tôi đề nghị mức thưởng là một phẩy năm tháng lương
+[01:22] Tôi không đồng ý với anh Minh
+[01:26] Nhân viên của chúng ta đã làm việc rất vất vả suốt năm qua
+[01:31] Đặc biệt là team kinh doanh đã vượt chỉ tiêu một trăm hai mươi phần trăm
+[01:37] Việc cắt giảm thưởng tết sẽ làm giảm động lực làm việc rất nhiều
+[01:43] Tôi hiểu quan điểm của cả hai bên
+[01:47] Anh Minh lo về tài chính còn chị Lan lo về tinh thần nhân viên
+[01:53] Vậy chúng ta có thể thương lượng được không
+[01:57] Ví dụ như thưởng theo hiệu suất từng phòng ban
+[02:02] Đó là một ý kiến hay
+[02:05] Chúng ta có thể áp dụng mức thưởng khác nhau
+[02:10] Hai tháng lương cho các phòng ban vượt chỉ tiêu
+[02:14] Một phẩy năm tháng cho các phòng ban đạt chỉ tiêu
+[02:19] Và một tháng cho các phòng ban chưa đạt
+[02:23] Cách này công bằng hơn và phù hợp với ngân sách
+[02:27] Tôi đồng ý
+[02:30] Tôi cũng đồng ý
+[02:33] Như vậy sẽ khuyến khích tinh thần thi đua giữa các phòng ban
+[02:38] Tốt vậy chúng ta thống nhất phương án này
+[02:43] Bà Hương vui lòng chuẩn bị văn bản chính thức
+[02:47] Và công bố trước ngày mười lăm tháng một
+[02:52] Vâng anh
+[02:55] Chúng ta chuyển sang vấn đề thứ hai về kế hoạch tuyển dụng
+[03:01] Theo nhu cầu từ các phòng ban
+[03:05] Chúng ta cần tuyển thêm bốn mươi lăm nhân viên trong quý một
+[03:11] Riêng bên IT chúng em cần mười developer và năm tester
+[03:17] Dự án lớn sẽ bắt đầu từ tháng hai
+[03:21] Nếu không tuyển kịp sẽ delay timeline nghiêm trọng
+[03:26] Bên em cũng cần tám người cho team content và digital marketing
+[03:32] Chiến dịch quý một rất lớn
+[03:35] Không đủ nhân lực sẽ không đạt KPI
+[03:40] Bốn mươi lăm người là con số quá lớn
+[03:44] Chi phí tuyển dụng và onboarding sẽ rất cao
+[03:49] Tôi đề nghị ưu tiên tuyển những vị trí thiết yếu nhất trước
+[03:54] Khoảng hai mươi lăm đến ba mươi người thôi
+[03:59] Anh Minh nói đúng
+[04:02] Chúng ta cần có thứ tự ưu tiên
+[04:06] Các phòng ban nào thật sự cấp thiết và ảnh hưởng trực tiếp đến doanh thu
+[04:12] Dự án của bên em là dự án chiến lược
+[04:16] Khách hàng đã ký hợp đồng năm mươi tỷ
+[04:20] Nếu delay sẽ mất hợp đồng và uy tín
+[04:25] Còn bên marketing chiến dịch quý một được anh Tuấn approve từ tháng mười một năm ngoái
+[04:32] Với ngân sách ba tỷ
+[04:35] Không có nhân lực thì ngân sách này cũng lãng phí
+[04:40] Tôi đề xuất như sau
+[04:43] IT tuyển mười hai người
+[04:46] Mười developer hai tester
+[04:49] Marketing tuyển sáu người
+[04:52] Các phòng ban còn lại tạm hoãn hoặc giảm xuống
+[04:57] Tổng cộng mười tám người trước
+[05:01] Sau đó đánh giá lại sau hai tháng
+[05:05] Con số này chấp nhận được
+[05:08] Tôi đồng ý
+[05:11] Em cần năm tester mà chỉ được hai thì rất khó
+[05:16] Nhưng nếu không có cách nào khác thì em chấp nhận
+[05:21] Em cũng vậy
+[05:23] Sáu người ít hơn kế hoạch nhưng em sẽ cố gắng sắp xếp
+[05:28] Tốt vậy quyết định là tuyển mười tám người trong đợt một
+[05:34] Bà Hương bắt đầu ngay từ tuần sau để kịp onboarding trước tết
+[05:41] Vâng anh
+[05:44] Chúng ta qua vấn đề cuối cùng về chương trình đào tạo
+[05:49] Năm nay công ty có ngân sách tám trăm triệu cho đào tạo nhân viên
+[05:55] Tôi đề xuất ba chương trình
+[05:58] Leadership cho cấp trưởng phòng
+[06:02] Kỹ năng chuyên môn cho nhân viên
+[06:05] Và tiếng Anh giao tiếp
+[06:09] Tám trăm triệu là con số lớn
+[06:12] Chương trình nào quan trọng nhất
+[06:16] Theo em thì Leadership training rất cần thiết
+[06:21] Nhiều trưởng phòng của chúng ta được thăng chức từ vị trí chuyên viên
+[06:27] Nhưng chưa có kỹ năng quản lý đội nhóm
+[06:32] Em đồng ý với chị Lan
+[06:35] Và thêm nữa training về công nghệ mới cũng cực kỳ quan trọng
+[06:41] Ngành IT thay đổi rất nhanh
+[06:44] Nếu không update kiến thức sẽ bị tụt hậu
+[06:49] Nhưng liệu nhân viên có thời gian tham gia không
+[06:53] Mọi người đều bận với công việc
+[06:57] Nếu bắt đi training nhiều sẽ ảnh hưởng năng suất
+[07:02] Chúng ta có thể tổ chức vào cuối tuần hoặc tối thứ sáu
+[07:08] Có thêm phụ cấp cho người tham gia
+[07:11] Hoặc là training online để linh hoạt hơn
+[07:16] Ý kiến hay
+[07:18] Vậy chúng ta ưu tiên hai chương trình
+[07:22] Leadership training bắt buộc cho ba mươi lăm trưởng phòng và phó
+[07:28] Còn lại là training chuyên môn tự chọn
+[07:32] Tiếng Anh tạm hoãn sang quý hai
+[07:36] Đồng ý vậy là hợp lý
+[07:40] Em cũng đồng ý
+[07:43] Tốt vậy chúng ta đã đi đến thống nhất về cả ba vấn đề lớn
+[07:49] Bà Hương tổng hợp lại các quyết định
+[07:53] Và gửi email cho toàn bộ Ban Giám đốc vào chiều nay
+[07:58] Ai còn ý kiến gì nữa không
+[08:02] Tôi xin bổ sung một điểm nhỏ
+[08:06] Về việc thưởng tết chúng ta cần có tiêu chí rõ ràng
+[08:11] Để đánh giá phòng ban nào đạt chỉ tiêu vượt chỉ tiêu
+[08:16] Tránh tranh cãi sau này
+[08:20] Vâng em sẽ phối hợp với phòng Kế hoạch
+[08:24] Để có bảng đánh giá cụ thể dựa trên KPI đã đề ra từ đầu năm
+[08:30] Rất tốt
+[08:32] Nếu không có gì thêm chúng ta kết thúc cuộc họp
+[08:37] Cảm ơn mọi người đã tham gia và đóng góp ý kiến
+[08:42] Cảm ơn anh chị
+[08:44] Em sẽ gửi biên bản họp trong hôm nay

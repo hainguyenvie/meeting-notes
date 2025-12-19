@@ -1,0 +1,286 @@
+# ============================================================================
+# GENERAL
+# ============================================================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============================================================================
+# NODE.JS / PNPM / NEXT.JS
+# ============================================================================
+node_modules/
+.pnpm-store/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Next.js cache
+frontend/.cache/
+frontend/public/sw.js
+frontend/public/workbox-*.js
+frontend/public/worker-*.js
+frontend/public/fallback-*.js
+
+# Environment variables (IMPORTANT: Don't commit secrets!)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# ============================================================================
+# TAURI / RUST
+# ============================================================================
+# Rust build artifacts
+frontend/src-tauri/target/
+**/target/
+
+# Cargo.lock (keep for applications, ignore for libraries)
+# frontend/src-tauri/Cargo.lock  # Uncomment if this is a library
+
+# Rust debug files
+*.pdb
+
+# Tauri bundler output
+frontend/src-tauri/target/release/bundle/
+frontend/src-tauri/target/debug/bundle/
+
+# WiX Toolset files (Windows installer)
+frontend/src-tauri/*.wixobj
+frontend/src-tauri/*.wixpdb
+
+# ============================================================================
+# PYTHON (for zipformer, phowhisper servers)
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+.conda/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# ============================================================================
+# MODELS & LARGE FILES (CRITICAL!)
+# ============================================================================
+# Whisper models (can be large, 100MB-5GB)
+frontend/src-tauri/models/
+*.bin
+*.ggml
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Zipformer models
+**/zipformer-*/
+sherpa-onnx-*/
+
+# PhoWhisper models (HuggingFace cache)
+**/.cache/huggingface/
+
+# Audio recordings (don't commit user data!)
+**/recordings/
+**/meetings/
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.ogg
+
+# Temporary audio files
+**/temp_audio/
+**/chunks/
+
+# ============================================================================
+# DATABASE (IMPORTANT: Don't commit user data!)
+# ============================================================================
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Production database backups
+*.sql
+*.dump
+
+# ============================================================================
+# LOGS & DEBUGGING
+# ============================================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Tauri logs
+frontend/src-tauri/logs/
+
+# Crash reports
+crash-*.log
+
+# ============================================================================
+# OS-SPECIFIC
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+
+# ============================================================================
+# EDITOR / IDE
+# ============================================================================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# ============================================================================
+# SECURITY & CREDENTIALS
+# ============================================================================
+# API keys and secrets
+*.key
+*.pem
+*.p12
+*.cer
+*.crt
+secrets/
+credentials/
+
+# OAuth tokens
+*.token
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# ============================================================================
+# TEST & COVERAGE
+# ============================================================================
+coverage/
+.nyc_output/
+*.lcov
+test-results/
+playwright-report/
+.coverage
+htmlcov/
+
+# ============================================================================
+# MISCELLANEOUS
+# ============================================================================
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Documentation build
+docs/_build/
+site/
+
+# Temporary files
+tmp/
+temp/
+
+# ============================================================================
+# PROJECT-SPECIFIC (Meetily)
+# ============================================================================
+# User settings (may contain personal paths)
+frontend/src-tauri/user_settings.json
+
+# Incremental save checkpoints
+**/.checkpoints/
+
+# Analytics data (privacy)
+**/analytics/
+
+# Downloaded models cache
+**/model_cache/
+
+# Experimental features data
+**/experimental/
+
+# ============================================================================
+# KEEP THESE FILES (explicitly tracked even if in node_modules pattern)
+# ============================================================================
+# None currently, but use ! prefix to force-include
+# Example: !important-file.txt
